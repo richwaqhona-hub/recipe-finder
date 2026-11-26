@@ -1,0 +1,46 @@
+# 🍽️ Recipe Finder
+
+## Deskripsi
+Recipe Finder adalah website pencarian resep makanan yang dibuat menggunakan HTML, Tailwind CSS, dan JavaScript dengan memanfaatkan TheMealDB API.
+
+Website ini membantu pengguna menemukan berbagai resep makanan berdasarkan nama makanan yang dicari.
+
+## Fitur Website
+- Mencari resep makanan berdasarkan nama.
+- Menampilkan foto makanan.
+- Menampilkan nama dan kategori makanan.
+- Menampilkan asal makanan.
+- Melihat bahan-bahan resep.
+- Menampilkan cara membuat makanan.
+- Menampilkan resep secara acak.
+
+## Teknologi yang Digunakan
+- HTML
+- Tailwind CSS
+- JavaScript
+- TheMealDB API
+
+## API yang Digunakan
+TheMealDB API
+
+Website: https://www.themealdb.com/
+
+Dokumentasi: https://www.themealdb.com/api.php
+
+## Cara Menjalankan
+1. Download atau clone repository ini.
+2. Buka folder proyek menggunakan Visual Studio Code.
+3. Jalankan file `index.html` menggunakan Live Server.
+4. Ketik nama makanan pada kolom pencarian.
+5. Klik tombol Cari Resep.
+
+## Struktur Folder
+```text
+Recipe-Finder/
+├── index.html
+├── index.js
+└── README.md
+```
+
+## Tujuan
+Proyek ini dibuat untuk memenuhi tugas pembuatan website menggunakan HTML, Tailwind CSS, JavaScript, dan API.
